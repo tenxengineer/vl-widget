@@ -1,0 +1,25 @@
+{
+  "name": "visibility-lab",
+  "label": "Visibility Lab",
+  "type": "widget",
+  "version": "0.1.0",
+  "exbVersion": "1.18.0",
+  "author": "Uzspace",
+  "description": "3D visibility analysis: facade camera, 360° and sector viewshed, laser scan, line of sight.",
+  "copyright": "",
+  "license": "",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "hasSettingPage": true,
+    "supportAutoSize": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 1280,
+    "height": 800
+  }
+}
