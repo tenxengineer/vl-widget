@@ -1,10 +1,12 @@
 {
   "portalItems": {
-    "itPark": "66bc7a95e24b4139b047a32e1d86b61b",
-    "samarkand": "2a0435ea270449628018986d6f9106b2"
+    "itPark": "b7bfa4e6598b44ecb5bb6b27507d79b0",
+    "samarkand": ""
   },
   "defaultPage": "viewshed",
   "theme": "auto",
   "locale": "uz",
-  "basemapBuildingsUrl": "https://basemaps3d.arcgis.com/arcgis/rest/services/Esri3D_Buildings_v1/SceneServer/layers/0"
+  "basemapBuildingsUrl": "https://basemaps3d.arcgis.com/arcgis/rest/services/Esri3D_Buildings_v1/SceneServer/layers/0",
+  "webSceneItemId": "3bc4b8dd77ff4c91a97a2a1683aaf70f",
+  "showModelOnStart": true
 }
