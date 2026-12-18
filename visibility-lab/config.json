@@ -5,5 +5,6 @@
   },
   "defaultPage": "viewshed",
   "theme": "auto",
-  "locale": "uz"
+  "locale": "uz",
+  "basemapBuildingsUrl": "https://basemaps3d.arcgis.com/arcgis/rest/services/Esri3D_Buildings_v1/SceneServer/layers/0"
 }
